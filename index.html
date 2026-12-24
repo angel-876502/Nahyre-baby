@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nahyre-baby</title>
+<style>
+  html,body{margin:0;height:100%;background:#020001}
+  video{display:block;width:100%;height:100vh;height:100dvh;object-fit:contain;cursor:pointer}
+</style>
+</head>
+<body>
+<video src="lilies.mp4" poster="poster.jpg" autoplay muted playsinline aria-label="Lilies made of code blooming, signed nahyre-baby"></video>
+<script>
+  const v = document.querySelector('video');
+  v.addEventListener('click', () => { v.currentTime = 0; v.play(); });
+</script>
+</body>
+</html>
